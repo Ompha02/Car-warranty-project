@@ -1,0 +1,250 @@
+id,region,car_model,claims,satisfaction,market,claims_level
+1,Northern Cape,Hatchback,0,8,5.3,Low
+2,Northern Cape,Compact SUV,4,7,7.1,Low
+3,Gauteng,Hatchback,4,8,6.9,Low
+4,Eastern Cape,Sedan,2,6.8,7.7,Low
+5,Free State,Hatchback,5,7.8,5.7,Low
+6,Eastern Cape,Sedan,2,6.6,7.4,Low
+7,Gauteng,Hatchback,0,7.8,4.2,Low
+8,Gauteng,Compact SUV,10,7.2,7.5,High
+9,Eastern Cape,Hatchback,2,6.9,6,Low
+10,Eastern Cape,Compact SUV,1,7.2,6.5,Low
+11,Gauteng,Compact SUV,11,6.7,7,High
+12,Eastern Cape,Compact SUV,1,6.4,6,Low
+13,Gauteng,Hatchback,3,7.8,7.4,Low
+14,Eastern Cape,Hatchback,1,7.2,6.9,Low
+15,Gauteng,Compact SUV,5,7.1,6.9,Low
+16,Western Cape,Compact SUV,2,6.9,7.7,Low
+17,Eastern Cape,Sedan,7,6.3,6.9,High
+18,KwaZulu-Natal,Hatchback,9,8.2,8.8,High
+19,Eastern Cape,Compact SUV,2,8,8.7,Low
+20,Western Cape,Hatchback,11,7.2,6.4,High
+21,Western Cape,Compact SUV,3,6.2,7.4,Low
+22,Free State,Compact SUV,7,6.8,6.2,High
+23,Free State,Hatchback,1,7.7,7.5,Low
+24,Northern Cape,Compact SUV,2,6.5,6.9,Low
+25,Eastern Cape,Hatchback,1,7.2,7,Low
+26,Gauteng,Hatchback,6,8.2,7,High
+27,Eastern Cape,Hatchback,7,7.8,7.3,High
+28,Gauteng,Compact SUV,15,8.3,5.9,High
+29,Gauteng,Sedan,3,7.5,7.7,Low
+30,Gauteng,Hatchback,5,7.3,7.3,Low
+31,Western Cape,Compact SUV,1,7.5,6.9,Low
+32,Gauteng,Sedan,10,6.4,6.8,High
+33,Free State,Sedan,1,7.4,6.9,Low
+34,Western Cape,Hatchback,3,7.8,7,Low
+35,KwaZulu-Natal,Compact SUV,5,6.8,7.7,Low
+36,Free State,Hatchback,5,7.7,7.4,Low
+37,Gauteng,Compact SUV,2,7.5,7.3,Low
+38,Eastern Cape,Compact SUV,3,7.5,7.4,Low
+39,KwaZulu-Natal,Hatchback,7,7.4,8,High
+40,Gauteng,Sedan,1,6.3,6.2,Low
+41,KwaZulu-Natal,Sedan,0,6.5,8.8,Low
+42,KwaZulu-Natal,Hatchback,6,7.3,6.4,High
+43,KwaZulu-Natal,Compact SUV,4,7.3,5.5,Low
+44,Gauteng,Compact SUV,2,7.6,5.9,Low
+45,Gauteng,Compact SUV,4,7.3,7.8,Low
+46,Eastern Cape,Hatchback,3,8.1,8.2,Low
+47,Gauteng,Hatchback,2,8.1,8.5,Low
+48,Gauteng,Hatchback,2,7.9,8.1,Low
+49,Free State,Sedan,4,6.2,7.3,Low
+50,Free State,Hatchback,6,8.1,7.7,High
+51,Western Cape,Hatchback,10,7.2,5.4,High
+52,Eastern Cape,Compact SUV,1,7.1,7,Low
+53,Northern Cape,Hatchback,4,7.6,4.9,Low
+54,Western Cape,Hatchback,4,7.7,8.4,Low
+55,Eastern Cape,Hatchback,3,7,8,Low
+56,Western Cape,Sedan,6,7,8,High
+57,Northern Cape,Sedan,3,7.3,8,Low
+58,KwaZulu-Natal,Hatchback,4,7.6,7.2,Low
+59,Free State,Sedan,13,6.8,6,High
+60,Eastern Cape,Hatchback,3,7.8,5.9,Low
+61,Northern Cape,Hatchback,1,7.6,6.4,Low
+62,Free State,Sedan,2,6,7.1,Low
+63,Gauteng,Compact SUV,2,6.1,6.3,Low
+64,Eastern Cape,Sedan,4,6.2,6.4,Low
+65,Western Cape,Compact SUV,11,6.3,7,High
+66,Gauteng,Sedan,2,6.4,6.5,Low
+67,Gauteng,Sedan,2,6.3,8.2,Low
+68,Gauteng,Compact SUV,10,7.2,7.4,High
+69,Free State,Sedan,3,6.3,7.2,Low
+70,Eastern Cape,Compact SUV,2,7.1,8.2,Low
+71,Gauteng,Sedan,1,6.4,5.4,Low
+72,Northern Cape,Sedan,0,5.8,7,Low
+73,Eastern Cape,Hatchback,4,7.8,7.1,Low
+74,Gauteng,Compact SUV,8,7.5,7.3,High
+75,Free State,Sedan,5,6.7,7.2,Low
+76,Free State,Compact SUV,10,7.6,7.1,High
+77,Northern Cape,Sedan,1,6.9,6.5,Low
+78,Eastern Cape,Hatchback,2,8.7,8.7,Low
+79,Free State,Hatchback,0,7.3,7.2,Low
+80,Eastern Cape,Sedan,3,6.3,7,Low
+81,Gauteng,Compact SUV,6,7.3,8,High
+82,Eastern Cape,Compact SUV,13,6.7,4.5,High
+83,Eastern Cape,Hatchback,3,6.9,6.6,Low
+84,Free State,Hatchback,3,7,6.7,Low
+85,Gauteng,Hatchback,3,7.6,7.5,Low
+86,Western Cape,Hatchback,3,7.4,7.7,Low
+87,Gauteng,Compact SUV,0,7.3,8.8,Low
+88,Free State,Sedan,10,6.8,4.9,High
+89,Gauteng,Hatchback,3,6.8,6,Low
+90,Free State,Hatchback,11,7.9,8,High
+91,Western Cape,Compact SUV,10,6.8,5.6,High
+92,Eastern Cape,Sedan,7,7,8.5,High
+93,Eastern Cape,Hatchback,2,7.7,7.6,Low
+94,Gauteng,Hatchback,1,6.1,7.4,Low
+95,Free State,Compact SUV,11,7.9,8.3,High
+96,Free State,Hatchback,2,8,8.3,Low
+97,Gauteng,Sedan,6,6.7,8.5,High
+98,Northern Cape,Compact SUV,9,6.9,7,High
+99,Free State,Compact SUV,3,7.5,6.6,Low
+100,Gauteng,Sedan,9,6,6.7,High
+101,Eastern Cape,Compact SUV,2,7.1,7.5,Low
+102,Western Cape,Sedan,7,7.5,6.9,High
+103,Gauteng,Compact SUV,12,7.3,7.4,High
+104,Free State,Compact SUV,2,6.8,6.6,Low
+105,Western Cape,Hatchback,4,7.5,6.5,Low
+106,Free State,Hatchback,8,8.5,7.6,High
+107,Eastern Cape,Sedan,7,5.9,6.2,High
+108,KwaZulu-Natal,Hatchback,4,7.3,7,Low
+109,Northern Cape,Sedan,3,6.2,7.2,Low
+110,Free State,Compact SUV,3,6.8,7.4,Low
+111,Western Cape,Compact SUV,0,7.6,7.6,Low
+112,Eastern Cape,Hatchback,3,8.4,9.1,Low
+113,Gauteng,Sedan,6,6.9,5.7,High
+114,Eastern Cape,Sedan,1,6.5,8,Low
+115,Eastern Cape,Compact SUV,1,6.5,6.7,Low
+116,Free State,Sedan,0,6.7,6.1,Low
+117,Eastern Cape,Compact SUV,3,7.8,9.7,Low
+118,Gauteng,Sedan,2,6.3,5.6,Low
+119,Free State,Compact SUV,2,6.1,7,Low
+120,Gauteng,Hatchback,4,8.3,7.5,Low
+121,Northern Cape,Compact SUV,3,6.4,7,Low
+122,Gauteng,Sedan,2,6.8,6.9,Low
+123,Gauteng,Compact SUV,2,7.2,7.3,Low
+124,Eastern Cape,Hatchback,7,7.8,7.7,High
+125,Gauteng,Hatchback,5,7.7,7.2,Low
+126,KwaZulu-Natal,Compact SUV,2,6.4,5.9,Low
+127,Western Cape,Hatchback,11,8.1,7.1,High
+128,Western Cape,Hatchback,2,7.4,7.2,Low
+129,Free State,Sedan,5,5.9,7,Low
+130,KwaZulu-Natal,Hatchback,11,8,7.3,High
+131,Eastern Cape,Sedan,5,5.6,6.6,Low
+132,Gauteng,Hatchback,4,7.4,8.1,Low
+133,Gauteng,Hatchback,2,7,5.3,Low
+134,Gauteng,Hatchback,8,7.3,8.1,High
+135,Eastern Cape,Hatchback,3,6.8,6.6,Low
+136,Northern Cape,Hatchback,4,6.8,6.2,Low
+137,KwaZulu-Natal,Sedan,5,6.9,6.4,Low
+138,Eastern Cape,Sedan,0,6.3,6.8,Low
+139,Western Cape,Sedan,0,6.6,7.3,Low
+140,Eastern Cape,Sedan,2,6.5,7.5,Low
+141,Gauteng,Compact SUV,1,6.6,6.2,Low
+142,Eastern Cape,Sedan,7,6.2,6.4,High
+143,Eastern Cape,Compact SUV,4,6.8,8.8,Low
+144,Eastern Cape,Compact SUV,4,7.4,6.8,Low
+145,Eastern Cape,Hatchback,1,7.8,6.5,Low
+146,Gauteng,Hatchback,2,8.1,7.8,Low
+147,Western Cape,Compact SUV,1,7.4,8.1,Low
+148,Northern Cape,Hatchback,3,7.4,6.1,Low
+149,Gauteng,Sedan,2,6.7,7.1,Low
+150,Gauteng,Sedan,7,6.7,8.7,High
+151,Eastern Cape,Hatchback,6,7.6,8.2,High
+152,Free State,Hatchback,4,7.8,7.3,Low
+153,Western Cape,Sedan,4,6.8,9.4,Low
+154,Western Cape,Sedan,2,7.5,6.1,Low
+155,Western Cape,Compact SUV,7,7.3,7.3,High
+156,Gauteng,Sedan,5,6.5,6.4,Low
+157,Gauteng,Compact SUV,3,6.4,7.1,Low
+158,Eastern Cape,Hatchback,5,7.3,6.8,Low
+159,Gauteng,Compact SUV,2,7.4,6,Low
+160,Free State,Hatchback,0,7.5,6,Low
+161,Free State,Hatchback,1,8.1,7.2,Low
+162,KwaZulu-Natal,Compact SUV,1,6.9,7.1,Low
+163,Gauteng,Sedan,0,5.9,6.1,Low
+164,Gauteng,Sedan,2,7.6,7.8,Low
+165,Gauteng,Sedan,3,6.7,7.3,Low
+166,Eastern Cape,Sedan,3,6.6,5.3,Low
+167,Northern Cape,Sedan,0,6.7,7.9,Low
+168,Gauteng,Sedan,8,7.1,6.4,High
+169,Eastern Cape,Compact SUV,5,6.5,7.3,Low
+170,Eastern Cape,Hatchback,3,8.2,7,Low
+171,Gauteng,Compact SUV,2,6.3,7.1,Low
+172,Gauteng,Sedan,4,6.1,6.6,Low
+173,Eastern Cape,Hatchback,6,7.4,6.8,High
+174,Gauteng,Hatchback,3,7.6,7.2,Low
+175,Northern Cape,Compact SUV,6,6.8,6.3,High
+176,Eastern Cape,Hatchback,8,8,8.4,High
+177,Northern Cape,Hatchback,0,8.6,6.1,Low
+178,Eastern Cape,Compact SUV,1,7,7.2,Low
+179,Northern Cape,Hatchback,20,7.5,7.6,High
+180,Free State,Compact SUV,1,7.7,9.2,Low
+181,Gauteng,Hatchback,4,7.7,8,Low
+182,Western Cape,Hatchback,2,7,7.9,Low
+183,Northern Cape,Hatchback,0,7.7,6.9,Low
+184,Gauteng,Sedan,4,6.7,7.7,Low
+185,KwaZulu-Natal,Sedan,3,5.4,5.9,Low
+186,Eastern Cape,Sedan,4,6.6,9.1,Low
+187,Free State,Sedan,3,6.2,6.8,Low
+188,Eastern Cape,Sedan,3,6.6,6.9,Low
+189,KwaZulu-Natal,Sedan,1,6.4,5.8,Low
+190,Free State,Sedan,3,6.9,6.5,Low
+191,Gauteng,Sedan,5,6.7,7.2,Low
+192,KwaZulu-Natal,Hatchback,4,8.1,6.7,Low
+193,Eastern Cape,Sedan,2,7.1,7.4,Low
+194,Free State,Hatchback,1,7.2,7.1,Low
+195,Free State,Sedan,4,6.6,6.7,Low
+196,Eastern Cape,Compact SUV,2,7.1,5.9,Low
+197,Gauteng,Sedan,5,6.4,7.8,Low
+198,Free State,Hatchback,0,7.6,7.6,Low
+199,Gauteng,Hatchback,2,8.2,7.4,Low
+200,Northern Cape,Compact SUV,10,6.9,6.2,High
+201,Free State,Hatchback,5,7.4,7.6,Low
+202,Western Cape,Compact SUV,3,7.2,6.9,Low
+203,Gauteng,Compact SUV,1,7,7.6,Low
+204,Gauteng,Compact SUV,2,6.8,6.6,Low
+205,Northern Cape,Sedan,6,6.6,7.1,High
+206,Western Cape,Compact SUV,0,7.6,8.4,Low
+207,Free State,Hatchback,1,7.5,6.7,Low
+208,Eastern Cape,Sedan,6,6.5,7,High
+209,Eastern Cape,Compact SUV,14,7.1,6.1,High
+210,KwaZulu-Natal,Sedan,3,6.8,7.9,Low
+211,Free State,Hatchback,1,6.6,4.8,Low
+212,Gauteng,Compact SUV,2,6.3,8.3,Low
+213,Northern Cape,Sedan,2,5.8,6.2,Low
+214,KwaZulu-Natal,Compact SUV,4,7.1,7.4,Low
+215,Gauteng,Sedan,1,6.5,6.5,Low
+216,KwaZulu-Natal,Sedan,4,7.3,5.7,Low
+217,Eastern Cape,Sedan,3,6.5,7.6,Low
+218,Gauteng,Sedan,2,6.2,6,Low
+219,Eastern Cape,Hatchback,1,8.7,6.8,Low
+220,Free State,Hatchback,2,7.7,7.2,Low
+221,Gauteng,Sedan,4,6.6,7.3,Low
+222,Eastern Cape,Compact SUV,9,7.1,8,High
+223,Western Cape,Compact SUV,1,6.5,7.6,Low
+224,Gauteng,Sedan,3,6.6,6.9,Low
+225,Free State,Hatchback,2,8.1,7.4,Low
+226,Western Cape,Sedan,1,6.5,8.4,Low
+227,Northern Cape,Hatchback,5,8.2,7.5,Low
+228,Northern Cape,Hatchback,1,7.4,7.5,Low
+229,Gauteng,Compact SUV,2,6.5,5.5,Low
+230,Gauteng,Compact SUV,0,6.7,7.4,Low
+231,Eastern Cape,Hatchback,4,7.2,7.3,Low
+232,Free State,Sedan,2,7.4,7.2,Low
+233,Gauteng,Hatchback,3,7,8.9,Low
+234,Northern Cape,Hatchback,6,7.6,6.6,High
+235,Gauteng,Hatchback,5,7.2,8.2,Low
+236,Gauteng,Compact SUV,6,7.8,9.8,High
+237,Gauteng,Hatchback,2,8.2,7.2,Low
+238,Eastern Cape,Compact SUV,4,7,7.6,Low
+239,Gauteng,Hatchback,3,6.9,4.9,Low
+240,Gauteng,Compact SUV,7,6.7,7.9,High
+241,Gauteng,Compact SUV,7,6.1,5.5,High
+242,KwaZulu-Natal,Compact SUV,2,6.1,7.1,Low
+243,Western Cape,Hatchback,3,7.4,6.5,Low
+244,Western Cape,Sedan,3,6.9,5.7,Low
+245,KwaZulu-Natal,Compact SUV,8,7.8,6.2,High
+246,Eastern Cape,Hatchback,5,6.9,5.2,Low
+247,Eastern Cape,Hatchback,2,8.7,7.5,Low
+248,Free State,Hatchback,3,7.9,7.3,Low
+249,Western Cape,Hatchback,3,6.9,6.8,Low
